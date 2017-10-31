@@ -4,9 +4,9 @@
 
 Goals: At the end of this stage, you should have installed the SDx tool and optionally attended training session(s).
 
-### * [[https://www.xilinx.com/registration/create-account.html|Register]] at Xilinx.com
+ ### * [Register](https://www.xilinx.com/registration/create-account.html) at Xilinx.com
 
-### * [[https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/sdx-development-environments.html|Download]] and Install SDx tools
+### * [Download](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/sdx-development-environments.html) and Install SDx tools
 
 Quick Links:
 * [Vivado Design Suite Installation Overview](https://www.xilinx.com/video/hardware/vivado-design-suite-installation-overview.html)
@@ -21,7 +21,7 @@ Quick Links:
 
 Goals: At the end of this stage, you should have picked an initial development platform and be able to learn the tool's features by running an example design on the chosen platform.
 
-Here are three choices based the type of ARM processor, FPGA resources, External Memory, IO interfaces, Performance, Accessories for reVISION and Price. Chose one of these platforms or visit [this](https://www.xilinx.com/products/design-tools/software-zone/sdsoc.html#boardskits) page for other alternatives.
+* ### Here are three choices based the type of ARM processor, FPGA resources, External Memory, IO interfaces, Performance, Accessories for reVISION and Price. Chose one of these platforms or visit [this](https://www.xilinx.com/products/design-tools/software-zone/sdsoc.html#boardskits) page for other alternatives.
 
   | Board|ARM Processors|FPGA Resources |  External Memory |IO Interfaces| Peak GOPS @INT8|  reVISION Accessories|
 |  [ZC702](https://www.xilinx.com/products/boards-and-kits/ek-z7-zc702-g.html#hardware)  | * Dual ARM Cortex-A9 core processors  | * System Logic Cells (K): 85 * Memory (Mb): 4.9 * DSP Slices: 220| * DDR3 Component Memory 1GB * 16MB Quad SPI Flash * 1KB IIC EEPROM | * Gigabit Ethernet GMII, RGMII and SGMII * USB OTG 1 (PS) - Host USB * 1 CAN with Wake on CAN (PS)*  USB UART (PS) * HDMI Video Out * XADC Header |  571  | [FMC-HDMI-CAM FMC module](https://www.avnet.com/shop/us/p/kits-and-tools/development-kits/avnet-engineering-services/aes-fmc-hdmi-cam-g-3074457345628965509/) ($250) provides * HDMI In * HDMI Out * Optional camera modules:* [ON Semiconductor PYTHON-1300-COLOR Camera ](https://www.avnet.com/shop/us/p/kits-and-tools/development-kits/avnet-engineering-services/aes-cam-on-p1300c-g-3074457345628965500/)($499)  |
